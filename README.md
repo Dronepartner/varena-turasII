@@ -2,7 +2,7 @@
 
 **Lietuviškai** · [English below](#english)
 
-Svetainė: https://dronepartner.github.io/varena-turasII/ · versija 2026-11-16
+Svetainė: https://dronepartner.github.io/varena-turasII/ · versija 2026-12-12
 
 ## Kas tai
 Statinė svetainė: HTML, JavaScript, paveikslai, PDF. Nereikia nei duomenų bazės, nei PHP ar Node.js. Visos nuorodos santykinės, todėl aplanką galima įkelti į bet kurią serverio vietą (domeno šaknį arba poaplankį, pvz. `/turas/`).
@@ -48,7 +48,7 @@ Daugiau nieko keisti nereikia.
 <a id="english"></a>
 # Varėna Artillery Range virtual tour – administrator notes
 
-Website: https://dronepartner.github.io/varena-turasII/ · version 2026-11-16
+Website: https://dronepartner.github.io/varena-turasII/ · version 2026-12-12
 
 ## What it is
 A static website: HTML, JavaScript, images, PDFs. No database, PHP or Node.js needed. All links are relative, so the folder can be placed anywhere on a server (domain root or a subfolder such as `/tour/`).
